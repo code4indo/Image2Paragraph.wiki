@@ -148,6 +148,18 @@ Dengan menjalankan perintah ini, Anda akan menginstal paket "mmcv" menggunakan O
 
 Dengan menjalankan perintah ini, Anda akan menginstal paket "spaCy" yang memungkinkan Anda untuk mengintegrasikan dan menggunakan fungsionalitas NLP yang disediakan oleh spaCy dalam aplikasi Anda.
 
+### Penjelasan en_core_web_sm
+
+`python -m spacy download en_core_web_sm` adalah perintah yang digunakan untuk mengunduh dan menginstal model bahasa Inggris berukuran kecil ("en_core_web_sm") untuk pustaka NLP (Natural Language Processing) spaCy. Berikut penjelasan detail dari kode tersebut:
+
+1. **`python -m`**: Perintah ini digunakan untuk menjalankan modul Python sebagai script. Dalam hal ini, modul yang akan dijalankan adalah "spacy".
+
+2. **`spacy download`**: Ini adalah perintah yang diberikan kepada modul "spaCy" untuk mengunduh model bahasa yang sesuai. SpaCy menyediakan berbagai model bahasa yang telah dilatih sebelumnya untuk memudahkan penggunaan.
+
+3. **`en_core_web_sm`**: Ini adalah model bahasa Inggris berukuran kecil yang disediakan oleh spaCy. Model ini mencakup berbagai fitur linguistik seperti tokenisasi, deteksi entitas bernama, parsing dependensi, dan lainnya. Model berukuran kecil ini cocok untuk penggunaan umum dan pengembangan, tetapi mungkin kurang akurat dibandingkan dengan model berukuran lebih besar yang disediakan oleh spaCy, seperti "en_core_web_md" (medium) dan "en_core_web_lg" (large).
+
+Dengan menjalankan perintah ini, Anda akan mengunduh dan menginstal model bahasa Inggris berukuran kecil "en_core_web_sm" untuk pustaka spaCy, yang memungkinkan Anda untuk menggunakan fungsionalitas NLP untuk teks berbahasa Inggris dalam aplikasi Anda.
+
 
 
 
