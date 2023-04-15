@@ -84,3 +84,15 @@ Dalam konteks kode yang Anda berikan sebelumnya, perintah pip install -e . digun
 3. **`transformers`**: Ini adalah nama paket yang akan diinstal atau diperbarui. Paket "transformers" adalah pustaka dari Hugging Face yang menyediakan model dan alat untuk bekerja dengan model berbasis Transformer, seperti BERT, GPT, T5, dan banyak lainnya. Pustaka ini sangat populer untuk tugas-tugas pemrosesan bahasa alami (NLP), seperti klasifikasi teks, ekstraksi informasi, terjemahan, dan lain-lain.
 
 Dalam ringkasan, perintah `pip install -U transformers` digunakan untuk menginstal atau memperbarui paket "transformers" ke versi terbaru yang tersedia.
+
+### Penjelasan 5 
+`pip install --upgrade diffusers[torch]` adalah perintah yang digunakan untuk menginstal atau memperbarui paket Python bernama "diffusers" dengan dukungan tambahan untuk PyTorch, menggunakan pip, manajer paket Python yang populer. Berikut penjelasan detail dari kode tersebut:
+
+1. **`pip install`**: Perintah ini digunakan untuk menginstal paket Python menggunakan pip.
+
+2. **`--upgrade`**: Opsi ini menandakan bahwa jika paket "diffusers" telah terinstal sebelumnya, perintah ini akan memperbaruinya ke versi terbaru yang tersedia. Jika paket belum terinstal, perintah ini akan menginstal versi terbaru.
+
+3. **`diffusers[torch]`**: Ini adalah nama paket yang akan diinstal atau diperbarui, dengan dukungan tambahan untuk PyTorch yang ditandai dengan `[torch]` di dalam tanda kurung siku. Paket "diffusers" mungkin menyediakan fungsionalitas yang dapat bekerja dengan atau tanpa PyTorch, dan dengan menyertakan `[torch]`, Anda memastikan bahwa Anda menginstal atau memperbarui paket dengan dukungan PyTorch.
+
+Dalam ringkasan, perintah `pip install --upgrade diffusers[torch]` digunakan untuk menginstal atau memperbarui paket "diffusers" ke versi terbaru yang tersedia, dengan dukungan tambahan untuk PyTorch.
+
