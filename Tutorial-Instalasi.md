@@ -139,5 +139,15 @@ Dalam ringkasan, perintah `pip install -U openmim` digunakan untuk menginstal at
 
 Dengan menjalankan perintah ini, Anda akan menginstal paket "mmcv" menggunakan OpenMIM, yang memungkinkan Anda untuk mengintegrasikan dan menggunakan fungsionalitas "mmcv" dalam aplikasi Anda.
 
+### Penjelasan SpaCy
+`pip install spacy` adalah perintah yang digunakan untuk menginstal paket Python bernama "spaCy" menggunakan pip, manajer paket Python yang populer. Berikut penjelasan detail dari kode tersebut:
+
+1. **`pip install`**: Perintah ini digunakan untuk menginstal paket Python menggunakan pip.
+
+2. **`spacy`**: Ini adalah nama paket yang akan diinstal. Paket "spaCy" adalah pustaka NLP (Natural Language Processing) yang kuat dan cepat untuk Python, yang dirancang khusus untuk produksi. SpaCy menyediakan berbagai fitur seperti tokenisasi, deteksi entitas bernama, parsing dependensi, dan banyak lagi. SpaCy juga mendukung berbagai bahasa dan menyediakan model pelatihan yang telah dilatih sebelumnya untuk memudahkan penggunaan.
+
+Dengan menjalankan perintah ini, Anda akan menginstal paket "spaCy" yang memungkinkan Anda untuk mengintegrasikan dan menggunakan fungsionalitas NLP yang disediakan oleh spaCy dalam aplikasi Anda.
+
+
 
 
