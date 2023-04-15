@@ -61,3 +61,14 @@ Fungsi utama Detectron2 adalah sebagai berikut:
 3. Menyediakan alat-alat untuk pelatihan, evaluasi, dan inferensi model pada dataset kustom.
 
 Detectron2 dirancang untuk memudahkan penelitian dalam bidang visi komputer dan membantu dalam pengembangan aplikasi yang memerlukan kemampuan deteksi objek, segmentasi, atau pose estimation berbasis deep learning.
+
+### Penjelasan 3 
+pip install -e . adalah perintah yang digunakan untuk menginstal paket Python secara "editable" atau "development mode" dari direktori saat ini. Berikut adalah penjelasan detail dari kode tersebut:
+
+    pip install: Perintah ini digunakan untuk menginstal paket Python menggunakan pip, manajer paket Python yang populer.
+
+    -e: Opsi ini menandakan bahwa paket harus diinstal dalam mode "editable" atau "development mode". Dalam mode ini, paket akan diinstal sebagai tautan ke direktori sumber kode saat ini, sehingga setiap perubahan yang Anda buat pada kode sumber akan segera tercermin dalam instalasi paket tanpa perlu menginstal ulang paket tersebut. Mode ini umum digunakan ketika Anda ingin mengembangkan atau mengubah kode sumber paket sambil menggunakannya dalam proyek lain.
+
+    .: Tanda titik ini menunjukkan direktori saat ini sebagai lokasi sumber kode paket yang akan diinstal. Anda harus berada dalam direktori yang berisi file setup.py atau pyproject.toml dari paket yang ingin Anda instal dalam mode editable.
+
+Dalam konteks kode yang Anda berikan sebelumnya, perintah pip install -e . digunakan untuk menginstal paket detectron2 dalam mode editable dari direktori "detectron2" yang diunduh sebelumnya. Dengan menginstal paket dalam mode ini, Anda dapat mengembangkan atau mengubah kode sumber detectron2 sambil menggunakannya dalam proyek Anda.
