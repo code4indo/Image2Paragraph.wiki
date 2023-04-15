@@ -106,4 +106,17 @@ Dalam ringkasan, perintah `pip install --upgrade diffusers[torch]` digunakan unt
 
 Dengan menjalankan perintah ini, Anda akan menginstal atau menggantikan versi "setuptools" yang ada dengan versi 59.5.0. Perlu dicatat bahwa jika Anda menggunakan lingkungan virtual atau conda, perubahan ini hanya akan berdampak pada lingkungan yang aktif saat itu. Jika tidak, perubahan ini akan mempengaruhi instalasi Python secara global.
 
+### Penjelasan 7 
+
+`pip install git+https://github.com/facebookresearch/segment-anything.git` adalah perintah yang digunakan untuk menginstal paket Python langsung dari repositori GitHub, menggunakan pip, manajer paket Python yang populer. Berikut penjelasan detail dari kode tersebut:
+
+1. **`pip install`**: Perintah ini digunakan untuk menginstal paket Python menggunakan pip.
+
+2. **`git+https://github.com/facebookresearch/segment-anything.git`**: Ini menunjukkan bahwa Anda ingin menginstal paket Python langsung dari repositori GitHub yang diberikan, bukan dari PyPI (Python Package Index) yang merupakan sumber paket default. Format URL ini memulai dengan "git+" yang menunjukkan bahwa sumber kode berasal dari repositori Git, diikuti oleh URL repositori GitHub.
+
+   Dalam hal ini, repositori yang ditargetkan adalah "segment-anything" dari "facebookresearch". Perintah ini akan mengunduh kode sumber repositori dan menginstal paket Python yang ada di dalamnya.
+
+Dengan menjalankan perintah ini, Anda akan menginstal paket Python "segment-anything" langsung dari repositori GitHub yang diberikan, bukan dari PyPI.
+
+
 
