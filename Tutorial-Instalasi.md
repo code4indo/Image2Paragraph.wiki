@@ -72,3 +72,15 @@ pip install -e . adalah perintah yang digunakan untuk menginstal paket Python se
     .: Tanda titik ini menunjukkan direktori saat ini sebagai lokasi sumber kode paket yang akan diinstal. Anda harus berada dalam direktori yang berisi file setup.py atau pyproject.toml dari paket yang ingin Anda instal dalam mode editable.
 
 Dalam konteks kode yang Anda berikan sebelumnya, perintah pip install -e . digunakan untuk menginstal paket detectron2 dalam mode editable dari direktori "detectron2" yang diunduh sebelumnya. Dengan menginstal paket dalam mode ini, Anda dapat mengembangkan atau mengubah kode sumber detectron2 sambil menggunakannya dalam proyek Anda.
+
+
+### Penjelasan 4
+`pip install -U transformers` adalah perintah yang digunakan untuk menginstal atau memperbarui paket Python bernama "transformers" menggunakan pip, manajer paket Python yang populer. Berikut penjelasan detail dari kode tersebut:
+
+1. **`pip install`**: Perintah ini digunakan untuk menginstal paket Python menggunakan pip.
+
+2. **`-U`**: Opsi ini, yang merupakan singkatan dari `--upgrade`, menandakan bahwa jika paket "transformers" telah terinstal sebelumnya, perintah ini akan memperbaruinya ke versi terbaru yang tersedia. Jika paket belum terinstal, perintah ini akan menginstal versi terbaru.
+
+3. **`transformers`**: Ini adalah nama paket yang akan diinstal atau diperbarui. Paket "transformers" adalah pustaka dari Hugging Face yang menyediakan model dan alat untuk bekerja dengan model berbasis Transformer, seperti BERT, GPT, T5, dan banyak lainnya. Pustaka ini sangat populer untuk tugas-tugas pemrosesan bahasa alami (NLP), seperti klasifikasi teks, ekstraksi informasi, terjemahan, dan lain-lain.
+
+Dalam ringkasan, perintah `pip install -U transformers` digunakan untuk menginstal atau memperbarui paket "transformers" ke versi terbaru yang tersedia.
