@@ -118,5 +118,18 @@ Dengan menjalankan perintah ini, Anda akan menginstal atau menggantikan versi "s
 
 Dengan menjalankan perintah ini, Anda akan menginstal paket Python "segment-anything" langsung dari repositori GitHub yang diberikan, bukan dari PyPI.
 
+### Penjelasan OPENMIM 
+
+`pip install -U openmim` adalah perintah yang digunakan untuk menginstal atau memperbarui paket Python bernama "openmim" menggunakan pip, manajer paket Python yang populer. Berikut penjelasan detail dari kode tersebut:
+
+1. **`pip install`**: Perintah ini digunakan untuk menginstal paket Python menggunakan pip.
+
+2. **`-U`**: Opsi ini, yang merupakan singkatan dari `--upgrade`, menandakan bahwa jika paket "openmim" telah terinstal sebelumnya, perintah ini akan memperbaruinya ke versi terbaru yang tersedia. Jika paket belum terinstal, perintah ini akan menginstal versi terbaru.
+
+3. **`openmim`**: Ini adalah nama paket yang akan diinstal atau diperbarui. Paket "openmim" (Open MIM - Model Integration Manager) adalah alat yang dikembangkan oleh OpenMMLab untuk mengelola berbagai model machine learning dan visi komputer, termasuk MMdetection, MMSegmentation, dan MMAction. OpenMIM menyediakan API yang konsisten untuk menginstal, mengunduh, dan menggunakan model-model tersebut, serta mengintegrasikannya ke dalam aplikasi Anda.
+
+Dalam ringkasan, perintah `pip install -U openmim` digunakan untuk menginstal atau memperbarui paket "openmim" ke versi terbaru yang tersedia.
+
+
 
 
