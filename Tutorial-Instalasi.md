@@ -36,3 +36,16 @@ python -m spacy download en_core_web_sm
 
 ![image](https://user-images.githubusercontent.com/70067620/232187279-4c3b0f7e-804f-4122-b468-568d4d2c5cad.png)
 
+### Penjelasan 1 
+Kode tersebut merupakan perintah pip yang digunakan untuk menginstal beberapa paket Python yang terkait dengan PyTorch, sebuah pustaka machine learning open-source yang sangat populer. Berikut adalah penjelasan detail dari kode tersebut:
+
+1. pip install: Perintah ini digunakan untuk menginstal paket Python menggunakan pip, manajer paket Python yang 
+torch==1.9.0+cu111: Paket ini adalah PyTorch dengan versi 1.9.0 dan dukungan CUDA 11.1. Angka "1.9.0" menunjukkan versi PyTorch yang akan diinstal, sementara "cu111" menunjukkan dukungan untuk NVIDIA CUDA Toolkit versi 11.1, yang memungkinkan akselerasi GPU saat menggunakan PyTorch.
+
+2. torchvision==0.10.0+cu111: Torchvision adalah paket tambahan untuk PyTorch yang menyediakan dataset, model, dan alat bantu untuk visi komputer. Di sini, torchvision versi 0.10.0 diinstal dengan dukungan untuk CUDA 11.1, seperti yang ditunjukkan oleh "cu111".
+
+3. torchaudio==0.9.0: Torchaudio adalah paket tambahan untuk PyTorch yang menyediakan dataset, model, dan alat bantu untuk audio. Di sini, torchaudio versi 0.9.0 diinstal.
+
+4. -f https://download.pytorch.org/whl/torch_stable.html: Opsi -f (atau --find-links) digunakan untuk menyediakan URL tambahan tempat pip harus mencari paket yang akan diinstal. Dalam hal ini, URL yang diberikan adalah repositori roda (whl) PyTorch yang stabil, di mana paket PyTorch, torchvision, dan torchaudio yang kompatibel dengan versi dan spesifikasi yang diberikan dapat ditemukan.
+
+Singkatnya, kode ini menginstal PyTorch versi 1.9.0 dengan dukungan CUDA 11.1, torchvision versi 0.10.0 dengan dukungan CUDA 11.1, dan torchaudio versi 0.9.0 menggunakan repositori roda PyTorch yang stabil.
