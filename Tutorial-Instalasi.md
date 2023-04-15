@@ -130,6 +130,14 @@ Dengan menjalankan perintah ini, Anda akan menginstal paket Python "segment-anyt
 
 Dalam ringkasan, perintah `pip install -U openmim` digunakan untuk menginstal atau memperbarui paket "openmim" ke versi terbaru yang tersedia.
 
+### Penjelasan mmcv
+`mim install mmcv` adalah perintah yang digunakan untuk menginstal paket bernama "mmcv" menggunakan OpenMIM (Model Integration Manager) yang dikembangkan oleh OpenMMLab. Berikut penjelasan detail dari kode tersebut:
+
+1. **`mim install`**: Perintah ini digunakan untuk menginstal paket yang terkait dengan OpenMMLab menggunakan OpenMIM. OpenMIM menyediakan API yang konsisten untuk mengelola berbagai model machine learning dan visi komputer.
+
+2. **`mmcv`**: Ini adalah nama paket yang akan diinstal. Paket "mmcv" (MMCV - Multimedia Computer Vision) adalah utilitas dasar yang dikembangkan oleh OpenMMLab untuk memfasilitasi penelitian dan pengembangan dalam bidang computer vision. MMCV menyediakan berbagai fungsi seperti pengolahan gambar, pengolahan video, dan utilitas pelatihan yang diperlukan oleh berbagai proyek OpenMMLab seperti MMdetection, MMSegmentation, dan MMAction.
+
+Dengan menjalankan perintah ini, Anda akan menginstal paket "mmcv" menggunakan OpenMIM, yang memungkinkan Anda untuk mengintegrasikan dan menggunakan fungsionalitas "mmcv" dalam aplikasi Anda.
 
 
 
