@@ -49,3 +49,15 @@ torch==1.9.0+cu111: Paket ini adalah PyTorch dengan versi 1.9.0 dan dukungan CUD
 4. -f https://download.pytorch.org/whl/torch_stable.html: Opsi -f (atau --find-links) digunakan untuk menyediakan URL tambahan tempat pip harus mencari paket yang akan diinstal. Dalam hal ini, URL yang diberikan adalah repositori roda (whl) PyTorch yang stabil, di mana paket PyTorch, torchvision, dan torchaudio yang kompatibel dengan versi dan spesifikasi yang diberikan dapat ditemukan.
 
 Singkatnya, kode ini menginstal PyTorch versi 1.9.0 dengan dukungan CUDA 11.1, torchvision versi 0.10.0 dengan dukungan CUDA 11.1, dan torchaudio versi 0.9.0 menggunakan repositori roda PyTorch yang stabil.
+
+### Penjelasan Detectron2
+Detectron2 adalah sebuah pustaka open-source yang dikembangkan oleh Facebook AI Research (FAIR) untuk tugas-tugas visi komputer berbasis deep learning, khususnya dalam bidang deteksi objek, segmentasi semantik, segmentasi instans, dan pose estimation. Detectron2 merupakan penerus dari Detectron, pustaka deteksi objek awal dari FAIR.
+
+Detectron2 dibangun menggunakan PyTorch, sebuah pustaka machine learning populer, dan menyediakan berbagai model state-of-the-art yang telah dilatih pada dataset seperti COCO, Cityscapes, dan LVIS. Beberapa model yang terdapat dalam pustaka ini meliputi Mask R-CNN, RetinaNet, Faster R-CNN, dan Cascade R-CNN.
+
+Fungsi utama Detectron2 adalah sebagai berikut:
+1. Menyediakan berbagai model state-of-the-art untuk deteksi objek, segmentasi semantik, segmentasi instans, dan pose estimation.
+2. Memudahkan penelitian dan pengembangan dalam bidang visi komputer dengan menyediakan API yang fleksibel dan mudah digunakan.
+3. Menyediakan alat-alat untuk pelatihan, evaluasi, dan inferensi model pada dataset kustom.
+
+Detectron2 dirancang untuk memudahkan penelitian dalam bidang visi komputer dan membantu dalam pengembangan aplikasi yang memerlukan kemampuan deteksi objek, segmentasi, atau pose estimation berbasis deep learning.
