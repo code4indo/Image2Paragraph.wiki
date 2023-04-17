@@ -19,3 +19,8 @@ source /etc/environment
 ```
 python main.py --image_src "/home/lambda_one/Desktop/Contoh-Arsip/0208.jpg"
 ```
+
+### memulai dengan gradio 
+```
+python main_gradio.py
+```
