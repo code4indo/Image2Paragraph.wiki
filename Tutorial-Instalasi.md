@@ -32,6 +32,7 @@ pip install -U openmim
 mim install mmcv
 pip install spacy
 python -m spacy download en_core_web_sm
+pip install gradio
 ```
 
 ![image](https://user-images.githubusercontent.com/70067620/232187279-4c3b0f7e-804f-4122-b468-568d4d2c5cad.png)
