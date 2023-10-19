@@ -47,3 +47,8 @@ cd /home/lambda_one/project/i2p
 pycharm . 
 python main_gradio.py
 ```
+membuat alias
+```
+alias pycharm='/home/lambda_one/.local/share/JetBrains/Toolbox/apps/pycharm-professional/bin/pycharm.sh'
+
+```
