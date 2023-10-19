@@ -24,3 +24,17 @@ python main.py --image_src "/home/lambda_one/Desktop/Contoh-Arsip/0208.jpg"
 ```
 python main_gradio.py
 ```
+
+### Menjalankan Aplikasi Deskripsi Arsip Foto
+Lokasi project: /home/lambda_one/project/i2p
+URL Aplikasi: http://172.16.20.185:7860/
+
+Pilhan menjalankan: 
+1. Screen
+```
+screen -ls 
+screen -S i2p 
+conda activate i2p
+```
+ctrl a + d
+2. Pycharm IDE
