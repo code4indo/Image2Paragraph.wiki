@@ -38,6 +38,12 @@ cd /home/lambda_one/project/i2p
 conda activate i2p
 python main_gradio.py # untuk versi indonesai 
 python main_gradio_en.py # untuk versi inggris 
+ctrl a + d   
 ```
-ctrl a + d
+
 2. Pycharm IDE
+```
+cd /home/lambda_one/project/i2p
+pycharm . 
+python main_gradio.py
+```
